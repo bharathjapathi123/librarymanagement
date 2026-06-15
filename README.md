@@ -20,12 +20,9 @@ Library Management is a simple and interactive web application that enables user
 
 * HTML5
 * CSS3
-* JavaScript (ES6)
+* JavaScript 
 * Bootstrap 4
 
-### API
-
-* CCBP Book Store API
 
 ## Project Structure
 
@@ -50,17 +47,6 @@ library-management/
    * Book Cover Image
    * Author Name
 
-## API Endpoint
-
-```
-https://apis.ccbp.in/book-store?title=<book_name>
-```
-
-Example:
-
-```
-https://apis.ccbp.in/book-store?title=harry%20potter
-```
 
 ## Key Functionalities
 
